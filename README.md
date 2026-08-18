@@ -1,141 +1,201 @@
 # 👋 Hi, I'm Suzain Gupta
 
-### 🚀 Full Stack Developer | MERN Stack | React.js | AI Enthusiast
+<p align="center">
+  <img src="https://capsule-render.vercel.app/api?type=waving&color=gradient&height=200&section=header&text=Suzain%20Gupta&fontSize=50&fontAlignY=35&animation=twinkling" width="100%" />
+</p>
 
 <p align="center">
-  <img src="https://capsule-render.vercel.app/api?type=waving&color=gradient&height=180&section=header&text=Suzain%20Gupta&fontSize=45&fontAlignY=35&animation=twinkling" />
+  <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=22&duration=3000&pause=1000&color=70A5FD&center=true&vCenter=true&width=800&lines=Full+Stack+Developer;MERN+Stack+Developer;React.js+Developer;AI+Enthusiast;Building+Scalable+Web+Applications" />
 </p>
 
 <p align="center">
   <a href="https://linkedin.com/in/suzain-gupta">
-    <img src="https://img.shields.io/badge/LinkedIn-Connect-blue?style=for-the-badge&logo=linkedin" />
+    <img src="https://img.shields.io/badge/LinkedIn-Suzain%20Gupta-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" />
   </a>
   <a href="mailto:suzaingupta9@gmail.com">
-    <img src="https://img.shields.io/badge/Email-Contact-red?style=for-the-badge&logo=gmail" />
+    <img src="https://img.shields.io/badge/Gmail-Contact-EA4335?style=for-the-badge&logo=gmail&logoColor=white" />
   </a>
-  <img src="https://komarev.com/ghpvc/?username=suzain-gupta&label=Profile%20Views&color=0e75b6&style=for-the-badge" />
+</p>
+
+<p align="center">
+  <img src="https://komarev.com/ghpvc/?username=suzain-gupta&label=Profile%20Views&color=70A5FD&style=for-the-badge" />
 </p>
 
 ---
 
-## 👨‍💻 About Me
+## 🚀 About Me
 
-I'm a passionate **Full Stack Developer** and **MCA student** focused on building responsive, scalable, and user-friendly web applications.
+I'm **Suzain Gupta**, a passionate **Full Stack Developer** and **MCA student** who enjoys building modern, responsive, and scalable web applications.
 
 🎓 Currently pursuing **Master of Computer Applications (MCA)** at **IILM University, Greater Noida** with a **9.75 CGPA**.
 
-💻 I enjoy working with **React.js, JavaScript, Node.js, Express.js, MongoDB** and modern frontend technologies.
+💻 Experienced in building applications using **React.js, JavaScript, Node.js, Express.js, and MongoDB**.
 
-🤖 I'm also interested in **Artificial Intelligence, AI-powered applications, and automation**.
+🤖 Interested in **Artificial Intelligence, AI-powered applications, automation, and intelligent web solutions**.
 
-🏆 Participated in multiple hackathons where I worked on AI-driven and innovative software solutions.
+🌐 I enjoy creating clean and responsive user interfaces and connecting them with reliable backend APIs.
 
-🌱 Currently improving my skills in **Full Stack Development, Cloud Technologies, DevOps, and AI-integrated applications**.
+🏆 Participated in hackathons and worked on innovative AI-based software solutions under strict time constraints.
 
-🎯 My goal is to build impactful products while continuously learning and exploring new technologies.
+☁️ Currently exploring **AWS, Docker, Jenkins, cloud technologies, and production-ready application development**.
+
+🎯 My goal is to become a strong **Full Stack Developer** and build products that solve real-world problems.
 
 ---
 
 ## 🛠️ Tech Stack
 
-### 💻 Languages
+### 💻 Programming Languages
 
 <p>
-<img src="https://skillicons.dev/icons?i=cpp,js,ts,html,css" />
+  <img src="https://skillicons.dev/icons?i=cpp,js,ts,html,css" />
 </p>
 
-### 🎨 Frontend Development
+### 🎨 Frontend
 
 <p>
-<img src="https://skillicons.dev/icons?i=react,redux,tailwind,materialui" />
+  <img src="https://skillicons.dev/icons?i=react,redux,tailwind" />
 </p>
 
-### ⚙️ Backend Development
+**Also familiar with:** Material UI
+
+### ⚙️ Backend
 
 <p>
-<img src="https://skillicons.dev/icons?i=nodejs,express" />
+  <img src="https://skillicons.dev/icons?i=nodejs,express" />
 </p>
 
 ### 🗄️ Database
 
 <p>
-<img src="https://skillicons.dev/icons?i=mongodb,mysql" />
+  <img src="https://skillicons.dev/icons?i=mongodb,mysql" />
 </p>
 
 ### ☁️ Tools & Technologies
 
 <p>
-<img src="https://skillicons.dev/icons?i=git,github,docker,jenkins,aws,postman,linux" />
+  <img src="https://skillicons.dev/icons?i=git,github,docker,jenkins,aws,postman,linux" />
 </p>
 
 ---
 
-## 🚀 Featured Projects
+# 🚀 Featured Projects
 
-### 🤖 InterviewIQ — AI Interview Platform
+## 🤖 InterviewIQ — AI Interview Platform
 
-**MERN Stack | AI | Firebase | REST API | Render**
+**MERN Stack | React.js | Node.js | Express.js | MongoDB | Firebase | AI**
 
-An AI-powered interview preparation platform designed to simulate technical and HR interviews.
+InterviewIQ is an **AI-powered interview platform** designed to help users prepare for technical and HR interviews.
 
-**Key Features:**
+### ✨ Key Features
 
-* 📄 Resume upload and analysis
-* 🤖 AI-generated technical & HR interview questions
+* 📄 Resume upload
+* 🤖 AI-generated technical interview questions
+* 👔 AI-generated HR interview questions
 * 📊 AI-generated interview performance reports
 * 🔐 Firebase Google Authentication
 * 💳 Credit-based access system
-* ⚙️ Secure REST APIs
-* 🗄️ MongoDB-based user and interview management
+* 🔗 Secure REST APIs
+* 🗄️ MongoDB database integration
+* 📚 Interview history management
 * 🎨 Responsive React.js interface
-* ✨ Smooth animations using Framer Motion
+* ✨ Framer Motion animations
 * ☁️ Full-stack deployment on Render
 
----
+### 🧩 Tech Stack
 
-### 👥 Customer Management App
-
-**React.js | REST APIs | Responsive UI**
-
-A responsive customer management application designed for efficient client and account management.
-
-**Key Features:**
-
-* 🔐 Login module
-* 📊 Client dashboard
-* 👤 Account management
-* 🔗 REST API integration
-* ⚡ Real-time data operations
-* 📱 Responsive desktop & mobile interface
-* 🚀 Optimized user experience
+```text
+Frontend  → React.js + Tailwind CSS + Framer Motion
+Backend   → Node.js + Express.js
+Database  → MongoDB
+Auth      → Firebase Google Authentication
+APIs      → REST APIs
+Deployment → Render
+```
 
 ---
 
-### 🧠 ContentFlowAI
+## 👥 Customer Management App
 
-**Multi-Agent AI Platform | Hackathon Project**
+**React.js | REST APIs | Responsive Design**
 
-Built during **Phantasia 3.0 at Bennett University** as part of **Team Code Storm 2026**.
+A responsive web application designed to efficiently manage customer, client, and account information.
 
-**Key Features:**
+### ✨ Key Features
 
-* 🤖 Multi-agent AI content generation
+* 🔐 Login Module
+* 📊 Client Dashboard
+* 👤 Account Management
+* 🔗 REST API Integration
+* ⚡ Real-time Data Operations
+* 📱 Responsive Desktop & Mobile UI
+* 🚀 Optimized User Experience
+
+### 🧩 Tech Stack
+
+```text
+Frontend → React.js
+Backend  → REST APIs
+Design   → Responsive UI
+```
+
+---
+
+## 🧠 ContentFlowAI
+
+**Multi-Agent AI Content Generation Platform**
+
+Developed during **Phantasia 3.0 at Bennett University** as part of **Team Code Storm 2026**.
+
+### ✨ Key Features
+
+* 🤖 Multi-agent AI architecture
+* 📝 AI-powered content generation
+* 🧠 Intelligent content planning
 * 🔄 Asynchronous workflow
-* 📝 AI-powered content planning
 * 📊 Analytics dashboard
-* ⚡ Rapid product development under a 24-hour hackathon
+* ⚡ Developed within a 24-hour hackathon
+
+### 🏆 Hackathon
+
+**Phantasia 3.0 — Bennett University**
+
+**Team:** Code Storm 2026
 
 ---
 
-## 🏆 Hackathons
+# 💼 Professional Experience
 
-### 🥇 Phantasia 3.0 — Bennett University
+## Frontend Developer Intern
 
-**Participant | Team: Code Storm 2026**
+### Cloudstok Technology — Noida
 
-Built **ContentFlowAI**, a multi-agent AI content generation platform featuring asynchronous workflows, content planning, and analytics.
+**Jan 2025 – Jun 2025**
 
-### 💡 HackO'Clock 2.0 — IILM University
+During my internship, I worked on frontend development using React.js and contributed to building responsive web interfaces.
+
+### 🔹 Responsibilities
+
+* ⚛️ Developed reusable UI components using React.js
+* 🔗 Integrated REST APIs with frontend applications
+* 🎨 Improved user interfaces and user experience
+* 📱 Developed responsive and optimized interfaces
+* 🧩 Worked with reusable frontend architecture
+* 🚀 Improved application usability across devices
+
+---
+
+# 🏆 Hackathons
+
+## ⚡ Phantasia 3.0 — Bennett University
+
+**Participant | Team Code Storm 2026**
+
+Built **ContentFlowAI**, a multi-agent AI content generation platform with asynchronous workflows, content planning, and analytics dashboard during a 24-hour hackathon.
+
+---
+
+## 💡 HackO'Clock 2.0 — IILM University
 
 **Participant | 2026**
 
@@ -143,129 +203,157 @@ Collaborated with a team to design and develop an innovative software prototype 
 
 ---
 
-## 💼 Experience
+# 🎓 Education
 
-### Frontend Developer Intern — Cloudstok Technology, Noida
+## 🎓 IILM University, Greater Noida
 
-**Jan 2025 – Jun 2025**
+**Master of Computer Applications — MCA**
 
-* Developed reusable UI components using React.js
-* Integrated REST APIs with frontend applications
-* Improved UI/UX and application interfaces
-* Built responsive and optimized web experiences
-* Worked on frontend development in a professional environment
+`Aug 2025 – May 2027`
+
+### ⭐ CGPA: 9.75
 
 ---
 
-## 🎓 Education
+## 🎓 ITM University, Gwalior
 
-### 🎓 IILM University, Greater Noida
+**Bachelor of Computer Applications — Honours**
 
-**Master of Computer Applications (MCA)**
-`2025 – 2027`
+`Apr 2022 – May 2025`
 
-**CGPA: 9.75**
-
-### 🎓 ITM University, Gwalior
-
-**Bachelor of Computer Applications (Honours)**
-`2022 – 2025`
-
-**CGPA: 8.48**
+### ⭐ CGPA: 8.48
 
 ---
 
-## 📊 GitHub Stats
+# 📊 GitHub Stats
 
 <p align="center">
-  <img src="https://github-readme-stats.vercel.app/api?username=suzain-gupta&show_icons=true&theme=tokyonight&hide_border=true&count_private=true" height="180"/>
-  <img src="https://github-readme-streak-stats.herokuapp.com/?user=suzain-gupta&theme=tokyonight&hide_border=true" height="180"/>
+  <img src="https://github-readme-stats.vercel.app/api?username=suzain-gupta&show_icons=true&hide_border=true&theme=tokyonight&rank_icon=github" width="48%" />
+  <img src="https://streak-stats.demolab.com?user=suzain-gupta&theme=tokyonight&hide_border=true" width="48%" />
 </p>
 
 ---
 
-## 💻 Most Used Languages
+# 🧑‍💻 Most Used Languages
 
 <p align="center">
-  <img src="https://github-readme-stats.vercel.app/api/top-langs/?username=suzain-gupta&layout=compact&theme=tokyonight&hide_border=true" />
+  <img src="https://github-readme-stats.vercel.app/api/top-langs/?username=suzain-gupta&layout=compact&hide_border=true&theme=tokyonight&langs_count=8" width="48%" />
 </p>
 
 ---
 
-## 📈 Contribution Graph
+# 📈 GitHub Contribution Graph
 
 <p align="center">
-  <img src="https://github-readme-activity-graph.vercel.app/graph?username=suzain-gupta&theme=tokyo-night&hide_border=true" />
+  <img src="https://github-readme-activity-graph.vercel.app/graph?username=suzain-gupta&theme=tokyo-night&hide_border=true&area=true" width="95%" />
 </p>
 
 ---
 
-## 🌱 Currently Learning
+# 🏆 GitHub Achievements
+
+<p align="center">
+  <img src="https://github-profile-trophy.vercel.app/?username=suzain-gupta&theme=tokyonight&no-frame=true&no-bg=true&margin-w=10&row=1&column=6" width="95%" />
+</p>
+
+---
+
+# 🌱 Currently Learning
 
 ```text
-Full Stack Development
-        ↓
-React.js + Node.js + Express.js
-        ↓
+React.js
+   ↓
+Node.js + Express.js
+   ↓
 MongoDB + REST APIs
-        ↓
+   ↓
 AI Integration
-        ↓
-AWS + Docker + Jenkins
-        ↓
-Building Production-Ready Applications 🚀
+   ↓
+AWS + Docker
+   ↓
+Jenkins + DevOps
+   ↓
+Production-Ready Full Stack Applications 🚀
 ```
 
 ---
 
-## 💡 What I Love Building
+# 💡 Areas I Love Working On
+
+| Area           | Focus                                 |
+| -------------- | ------------------------------------- |
+| ⚛️ Frontend    | React.js, Redux Toolkit, Tailwind CSS |
+| ⚙️ Backend     | Node.js, Express.js, REST APIs        |
+| 🗄️ Database   | MongoDB, SQL                          |
+| 🤖 AI          | AI-powered applications & automation  |
+| ☁️ Cloud       | AWS & cloud technologies              |
+| 🐳 DevOps      | Docker, Jenkins                       |
+| 🔧 Development | Git, GitHub, Postman                  |
+| 🐧 Platform    | Linux                                 |
+
+---
+
+# 🎯 My Development Journey
 
 ```text
-🤖 AI-Powered Applications
-🌐 Full Stack Web Applications
-⚛️ Modern React Interfaces
-🔌 RESTful APIs
-🗄️ Scalable Database Solutions
-☁️ Cloud-Based Applications
-🚀 Developer Tools & Automation
+        💻 Programming
+              │
+              ▼
+       🌐 Web Development
+              │
+              ▼
+        ⚛️ React.js
+              │
+              ▼
+       ⚙️ Node.js + Express
+              │
+              ▼
+        🗄️ MongoDB + SQL
+              │
+              ▼
+        🤖 AI Integration
+              │
+              ▼
+       ☁️ Cloud & DevOps
+              │
+              ▼
+     🚀 Production Applications
 ```
 
 ---
 
-## 🤝 Let's Connect
+# 💭 Developer Mindset
 
-I'm always interested in connecting with developers, recruiters, founders, and tech enthusiasts.
+> **Build → Learn → Experiment → Improve → Repeat 🚀**
+
+I believe the best way to learn technology is by **building real-world projects**, solving problems, participating in hackathons, and continuously improving.
+
+---
+
+# 🤝 Let's Connect
 
 <p align="center">
 
 <a href="https://linkedin.com/in/suzain-gupta">
-<img src="https://img.shields.io/badge/LinkedIn-Suzain%20Gupta-0A66C2?style=for-the-badge&logo=linkedin" />
+<img src="https://img.shields.io/badge/LinkedIn-Suzain%20Gupta-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" />
 </a>
 
 <a href="mailto:suzaingupta9@gmail.com">
-<img src="https://img.shields.io/badge/Gmail-suzaingupta9%40gmail.com-EA4335?style=for-the-badge&logo=gmail" />
+<img src="https://img.shields.io/badge/Email-suzaingupta9%40gmail.com-EA4335?style=for-the-badge&logo=gmail&logoColor=white" />
 </a>
 
 </p>
 
 ---
 
-## ⚡ Developer Mindset
-
-> **"Build. Learn. Improve. Repeat."**
-
-I believe in learning by building real-world projects, experimenting with new technologies, participating in hackathons, and continuously improving my development skills.
-
----
-
 <p align="center">
 
-### ⭐ Thanks for visiting my profile!
+### ⭐ Thanks for visiting my GitHub profile!
 
-**Let's build something amazing together 🚀**
+### 🚀 Let's build something amazing together.
 
 </p>
 
 <p align="center">
-  <img src="https://capsule-render.vercel.app/api?type=waving&color=gradient&height=120&section=footer" />
+  <img src="https://capsule-render.vercel.app/api?type=waving&color=gradient&height=120&section=footer" width="100%" />
 </p>
